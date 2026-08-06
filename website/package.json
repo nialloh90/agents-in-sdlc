@@ -16,6 +16,7 @@
   "dependencies": {
     "@astrojs/check": "^0.9.10",
     "@astrojs/starlight": "^0.41.6",
+    "@astrojs/compiler-binding": "0.3.2",
     "astro": "^7.1.6",
     "sharp": "^0.35.3",
     "typescript": "^6.0.3"
@@ -23,5 +24,8 @@
   "devDependencies": {
     "@typescript/native-preview": "^7.0.0-dev.20260707.2",
     "remark-github-admonitions-to-directives": "^2.1.0"
+  },
+  "engines": {
+    "node": ">=22.12.0"
   }
 }
